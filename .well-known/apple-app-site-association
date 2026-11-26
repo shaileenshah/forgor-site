@@ -1,0 +1,17 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "9D738V9F8Q.app.forgor.ios"
+        ],
+        "components": [
+          {
+            "/": "/join/*",
+            "comment": "Household invites: forgor.app/join/CODE and /join/?c=CODE"
+          }
+        ]
+      }
+    ]
+  }
+}
