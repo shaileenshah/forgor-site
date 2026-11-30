@@ -9,6 +9,7 @@ Forgor is a reminder app for dates, not a to-do list. People use it when the dat
 - Platform: iPhone (iOS). Android: in testing on Google Play, not yet public.
 - Price: no cost, no paid tier, no ads
 - App Store: https://apps.apple.com/us/app/forgor/id6813771857
+- Social: Instagram https://www.instagram.com/forgor.app/ · YouTube https://www.youtube.com/@Forgor-m3d · X https://x.com/Forgorapp · TikTok https://www.tiktok.com/@forgor.app · Threads https://www.threads.net/@forgor.app · Facebook https://www.facebook.com/profile.php?id=61594701314763 · LinkedIn https://www.linkedin.com/company/forgor/ · Pinterest https://www.pinterest.com/forgorapp/
 - Maker: Sym Ventures LLC, Roanoke, TX, USA · founder Shaileen Shah · hello@forgor.app
 - Categories: Anniversaries (birthdays, anniversaries), Home, Car, Documents, Health, Money, plus suggested ones (Subscriptions, Pets, Kids, School, Travel, Rentals & leases, Work, and more) and any category you make yourself
 - Ways to add a date: type it; scan a photo of a bill, registration card or document; forward an email to the household's own Forgor address; import birthdays from Contacts; let Forgor find birthdays, renewals and appointments in the iPhone's calendars (iCloud, Google, Outlook), read-only
