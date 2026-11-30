@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://forgor.app/</loc><lastmod>2026-11-09</lastmod></url>
+  <url><loc>https://forgor.app/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://forgor.app/calendar/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://forgor.app/tools/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://forgor.app/privacy</loc><lastmod>2026-11-07</lastmod></url>
@@ -14,4 +14,12 @@
   <url><loc>https://forgor.app/texas-homeowner-checklist/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://forgor.app/birthdays/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://forgor.app/household-dates-checklist/</loc><lastmod>2026-11-09</lastmod></url>
+  <url>
+    <loc>https://forgor.app/about/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://forgor.app/apple-reminders-alternative/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
 </urlset>

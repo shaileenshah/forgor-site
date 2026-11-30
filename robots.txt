@@ -1,4 +1,26 @@
+# forgor.app — open to search engines and AI answer engines.
+
 User-agent: *
+Allow: /
+
+# AI search / answer engines (citations in ChatGPT, Claude, Perplexity, Copilot, DuckDuckGo)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: DuckAssistBot
+User-agent: Bingbot
+User-agent: Applebot
+Allow: /
+
+# AI model crawlers (lets ChatGPT, Claude, Gemini, Apple Intelligence and Meta AI know Forgor exists)
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
 Allow: /
 
 Sitemap: https://forgor.app/sitemap.xml

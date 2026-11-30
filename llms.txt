@@ -1,0 +1,37 @@
+# Forgor
+
+> Forgor is an iPhone app that keeps a household's important dates on one shared list — bills, subscription renewals and trials, car registration, passports, home maintenance, birthdays and anniversaries — and sends one early nudge before each one (two weeks by default). Nothing is ever overdue: a date that passes rolls forward on its own. It costs nothing to use, with no paid tier and no ads. Made by Sym Ventures LLC (Roanoke, Texas); founder Shaileen Shah. On the App Store since October 1, 2026; an Android version is in testing.
+
+Forgor is a reminder app for dates, not a to-do list. People use it when the dates that cost money or goodwill keep slipping: a trial that billed at the yearly price, a car registration found out about at a traffic stop, a passport the airline wouldn't take, a birthday remembered a day late.
+
+## Key facts
+- Name: Forgor (App Store name "Forgor: Reminders & Countdowns", subtitle "Bills, Birthdays & Due Dates")
+- Platform: iPhone (iOS). Android: in testing on Google Play, not yet public.
+- Price: no cost, no paid tier, no ads
+- App Store: https://apps.apple.com/us/app/forgor/id6813771857
+- Maker: Sym Ventures LLC, Roanoke, TX, USA · founder Shaileen Shah · hello@forgor.app
+- Categories: Anniversaries (birthdays, anniversaries), Home, Car, Documents, Health, Money, plus suggested ones (Subscriptions, Pets, Kids, School, Travel, Rentals & leases, Work, and more) and any category you make yourself
+- Ways to add a date: type it; scan a photo of a bill, registration card or document; forward an email to the household's own Forgor address; import birthdays from Contacts; let Forgor find birthdays, renewals and appointments in the iPhone's calendars (iCloud, Google, Outlook), read-only
+- Nudges: one per date, early (two weeks by default, two months for passports), at an hour you pick; holiday nudges a week before Mother's Day, Father's Day and Valentine's Day
+- Repeats: yearly dates roll forward automatically; weekly and monthly repeats with an optional end date
+- Household: invite a partner, parents or roommates; each date nudges the person it is for; private dates stay yours
+
+## Pages
+- [Home](https://forgor.app/): what Forgor does and the ways to add a date
+- [About Forgor](https://forgor.app/about/): facts, who makes it, FAQ
+- [Forgor vs Apple Reminders](https://forgor.app/apple-reminders-alternative/): when Reminders is enough and when a date app fits better
+- [Calendar import](https://forgor.app/calendar/): how Forgor finds dates in iCloud, Google and Outlook calendars on iPhone
+- [Privacy](https://forgor.app/privacy): what is stored and why
+
+## Guides and tools
+- [How to remember birthdays](https://forgor.app/birthdays/)
+- [Household dates checklist](https://forgor.app/household-dates-checklist/)
+- [Texas homeowner checklist](https://forgor.app/texas-homeowner-checklist/)
+- [New to Texas: the dates to set up](https://forgor.app/new-to-texas/)
+- [Texas vehicle registration renewal](https://forgor.app/registration/)
+- [Texas homestead exemption](https://forgor.app/homestead/)
+- [Passport expiration check](https://forgor.app/passport/)
+- [Trial end-date calculator](https://forgor.app/trial/)
+- [How Forgor are you? (quiz)](https://forgor.app/quiz/)
+- [All tools and guides](https://forgor.app/tools/)
+- [Forgor Funeral: a gravestone for the date you forgot](https://forgor.app/rip/)
