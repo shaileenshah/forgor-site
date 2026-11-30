@@ -21,6 +21,12 @@ Forgor is a reminder app for dates, not a to-do list. People use it when the dat
 - [Home](https://forgor.app/): what Forgor does and the ways to add a date
 - [About Forgor](https://forgor.app/about/): facts, who makes it, FAQ
 - [Forgor vs Apple Reminders](https://forgor.app/apple-reminders-alternative/): when Reminders is enough and when a date app fits better
+- [Forgor vs Google Calendar for birthdays](https://forgor.app/google-calendar-birthdays/)
+- [Forgor vs Cozi](https://forgor.app/cozi-alternative/): Cozi for the family's week, Forgor for the year's dates
+- [Best apps for household dates](https://forgor.app/best-apps-household-dates/): Forgor, Cozi, Apple Reminders, Google Calendar compared
+- [Photo scan](https://forgor.app/scan/): turn a photo of a bill or document into a reminder, read on the phone
+- [Email forwarding](https://forgor.app/email-forwarding/): forward a renewal email to the household's Forgor address
+- [Household sharing](https://forgor.app/household/): one list, each date nudges the person it is for
 - [Calendar import](https://forgor.app/calendar/): how Forgor finds dates in iCloud, Google and Outlook calendars on iPhone
 - [Privacy](https://forgor.app/privacy): what is stored and why
 
